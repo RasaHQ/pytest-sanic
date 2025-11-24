@@ -10,7 +10,7 @@ install_requires = [
     'pytest>=5.2',
     'httpx>=0.15.4',
     'async_generator>=1.10',
-    'websockets>=9.1,<11.0',
+    'websockets>=9.1,<16.0',
 ]
 
 tests_require = []
@@ -33,8 +33,10 @@ setup(name='pytest-sanic',
           'License :: OSI Approved :: MIT License',
           'Programming Language :: Python',
           'Programming Language :: Python :: 3',
-          'Programming Language :: Python :: 3.7',
-          'Programming Language :: Python :: 3.8',
+          'Programming Language :: Python :: 3.9',
+          'Programming Language :: Python :: 3.10',
+          'Programming Language :: Python :: 3.11',
+          'Programming Language :: Python :: 3.12',
       ],
       entry_points={
         'pytest11': ['sanic = pytest_sanic.plugin'],

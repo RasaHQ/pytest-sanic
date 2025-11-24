@@ -16,3 +16,5 @@ error.log
 pip-selfcheck.json
 .pytest_cache/
 LICENSE.md
+# Snyk Security Extension - AI Rules (auto-generated)
+.cursor/rules/snyk_rules.mdc
